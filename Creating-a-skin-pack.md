@@ -1,6 +1,8 @@
 In this tutorial I will show you how to pack a skin using zxcPandora's skin tool. **In this tutorial I am assuming you have already made the skin or are just replacing a current skin with default** | **WARNING PLEASE DOWNLOAD THE SKIN MAKER TOOL, NOT USER** https://github.com/zxcPandora/Titanfall2-SkinTool/releases 
 Now that you have downloaded the skin tool maker, please run the tool and set the correct game path.
 https://cdn.discordapp.com/attachments/922663326994018366/931973933299802152/unknown.png
+
+Common Game locations:
 %ProgramFiles(x86)%\Steam\steamapps\common\Titanfall2
 %ProgramFiles(x86)%\Origin Games\Titanfall2\
 Once you have set the game path, we can continue with the tutorial.
