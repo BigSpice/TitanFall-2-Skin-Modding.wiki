@@ -3,7 +3,7 @@ Now that you have downloaded the skin tool maker, please run the tool and set th
 https://cdn.discordapp.com/attachments/922663326994018366/931973933299802152/unknown.png
 
 Common Game locations:
-%ProgramFiles(x86)%\Steam\steamapps\common\Titanfall2
+%ProgramFiles(x86)%\Steam\steamapps\common\Titanfall2 |
 %ProgramFiles(x86)%\Origin Games\Titanfall2\
 
 Once you have set the game path, we can continue with the tutorial.
