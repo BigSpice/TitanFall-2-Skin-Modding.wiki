@@ -13,6 +13,12 @@ What is shown in the screenshot is what should pop up, if so then we can continu
 
 Now, set a name for the skin you have made, then set the asset type, this NEEDS to match whatever model the skin is for. Next, set the save path.
 
+**THE BELOW IS FOR PEOPLE WHO JUST WANT TO REVERT BACK TO DEFAULT SKINS**
+
+**If you do not have the default textures, you are in luck** :https://github.com/BigSpice/TitanFall_2_Weapon_Skin_Modding/tree/main/Weapon%20Textures/Compiled%20textures
+**Download whatever gun you want to revert back to normal and now just import it like normal**
+
+
 Once you have done that, just drag the textures into the right locations, if you are unaware of what layer is what then reference this image : https://cdn.discordapp.com/attachments/904102903277584444/935876744932634674/Texture-linking.png
 
 Once You have dragged the layers to the right locations, just click generate and we are almost done! Once the skin is done generating, just exit the skin maker tab and then click the three little dots to open a file explorer, select the skin zip and click "open". Once you click "import skin", you are done! You now have just successfully packed a skin and installed it!
