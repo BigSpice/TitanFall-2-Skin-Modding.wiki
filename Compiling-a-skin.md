@@ -1,3 +1,9 @@
+**THE BELOW IS FOR PEOPLE WHO JUST WANT TO REVERT BACK TO DEFAULT SKINS. IF YOU DO NOT WISH FOR THIS JUST SKIP PAST**
+
+**If you do not have the default textures, you are in luck** :https://github.com/BigSpice/TitanFall_2_Weapon_Skin_Modding/tree/main/Weapon%20Textures/Compiled%20textures
+**Download whatever gun you want to revert back to normal and now just import it like normal**
+ 
+
 In this tutorial I will show you how to pack a skin using zxcPandora's skin tool. **In this tutorial I am assuming you have already made the skin or are just replacing a current skin with default** | **WARNING PLEASE DOWNLOAD THE SKIN MAKER TOOL, NOT USER** https://github.com/zxcPandora/Titanfall2-SkinTool/releases 
 Now that you have downloaded the skin tool maker, please run the tool and set the correct game path.
 https://cdn.discordapp.com/attachments/922663326994018366/931973933299802152/unknown.png
@@ -14,9 +20,6 @@ What is shown in the screenshot is what should pop up, if so then we can continu
 Now, set a name for the skin you have made, then set the asset type, this NEEDS to match whatever model the skin is for. Next, set the save path.
 
 **THE BELOW IS FOR PEOPLE WHO JUST WANT TO REVERT BACK TO DEFAULT SKINS**
-
-**If you do not have the default textures, you are in luck** :https://github.com/BigSpice/TitanFall_2_Weapon_Skin_Modding/tree/main/Weapon%20Textures/Compiled%20textures
-**Download whatever gun you want to revert back to normal and now just import it like normal**
 
 
 Once you have done that, just drag the textures into the right locations, if you are unaware of what layer is what then reference this image : https://cdn.discordapp.com/attachments/904102903277584444/935876744932634674/Texture-linking.png
