@@ -25,4 +25,4 @@ EXAMPLE: ![91C9029E-8E1C-47B9-A9C6-8978C5F80C8D](https://user-images.githubuserc
 
 
 **MAKING SKINS**:
-(This section will be unfinished hopefully for only a day or two so if you are reading this come back at a later date, Thank you.
+(This section will be unfinished hopefully for only a day or two so if you are reading this come back at a later date, Thank you.)
