@@ -2,12 +2,14 @@
 **Terms the community uses**:
 
 **DDS MEANING**: DDS is the file format the most common skins use.
+This file type is stand still, meaning it CANT be animated.
 
 These skins are streamed onto guns and can only be seen from a certain distance.
 
  They typically come in at a resolution of 2048 or below. 
 
-**VTF MEANING**: VTF is the second file format that can be used for skins
+**VTF MEANING**: VTF is the second file format that can be used for skins. 
+This file type CAN be animated, most vtf skins are made because they have some type of animation.
 
 It is uncommon as it takes more knowledge, time, and skill to make skins with.
 
