@@ -13,7 +13,7 @@ This file type CAN be animated, most vtf skins are made because they have some t
 
 It is uncommon as it takes more knowledge, time, and skill to make skins with.
 
-It usually comes in at 2048x2048 and 125 or so fps.
+It usually comes in 2048x2048 resolution and 125 fps.
 
 They can be seen from any distance. (Downside is these skins do NOT have reflections)
 
