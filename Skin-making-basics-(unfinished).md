@@ -19,7 +19,7 @@ They can be seen from any distance. (Downside is these skins do NOT have reflect
 
 **COMPILED/COMPILING MEANING:** If you download a skin and its zipped up and has the folders “2048”, “1024”, and “512” that is a compiled skin. (Just to clarify, SOME not ALL skins dont use texture sizes like 512 or 1024)
 
-**LAYERS MEANING**: If someone says a layer with the context being skin making, they are talking about a texture used for a skin. 
+**LAYERS/MAPS MEANING**: If someone says a layer/map with the context being skin making, they are usually talking about a texture used for a skin. 
 
 EXAMPLE: ![91C9029E-8E1C-47B9-A9C6-8978C5F80C8D](https://user-images.githubusercontent.com/67673778/156753652-e55254ad-c086-48f1-815a-997f8f14db92.png)
 
