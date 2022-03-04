@@ -1,0 +1,19 @@
+**Terms the community uses**:
+
+**DDS MEANING**: DDS is the file format the most common skins use.
+
+These skins are streamed onto guns and can only be seen from a certain distance.
+
+ They typically come in at a resolution of 2048 or below. 
+
+**VTF MEANING**: VTF is the second file format that can be used for skins
+
+It is uncommon as it takes more knowledge, time, and skill to make skins with.
+
+It usually comes in at 2048x2048 and 125 or so fps.
+
+They can be seen from any distance. (Downside is these skins do NOT have reflections)
+
+**COMPILED/COMPILING MEANING:** If you download a skin and its zipped up and has the folders “2048”, “1024”, and “512” that is a compiled skin. (Just to clarify, SOME not ALL skins dont use texture sizes like 512 or 1024)
+
+**LAYERS MEANING**: If someone says a layer with the context being skin making, they are talking about a texture used for a skin. 
