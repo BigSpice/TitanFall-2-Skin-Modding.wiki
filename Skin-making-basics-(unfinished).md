@@ -20,3 +20,5 @@ They can be seen from any distance. (Downside is these skins do NOT have reflect
 **LAYERS MEANING**: If someone says a layer with the context being skin making, they are talking about a texture used for a skin. 
 
 EXAMPLE: ![91C9029E-8E1C-47B9-A9C6-8978C5F80C8D](https://user-images.githubusercontent.com/67673778/156753652-e55254ad-c086-48f1-815a-997f8f14db92.png)
+
+
