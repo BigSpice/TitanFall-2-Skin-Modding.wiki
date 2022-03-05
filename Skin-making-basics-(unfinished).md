@@ -21,8 +21,11 @@ They can be seen from any distance. (Downside is these skins do NOT have reflect
 
 **LAYERS/MAPS MEANING**: If someone says a layer/map with the context being skin making, they are usually talking about a texture used for a skin. 
 
-Ambient Occlusion Definition:  ambient occlusion is a shading and rendering technique used to calculate how exposed each point in a scene is to ambient lighting. For example, the interior of a tube is typically more occluded (and hence darker) than the exposed outer surfaces, and becomes darker the deeper inside the tube one goes.  
+**Ambient Occlusion Definition**: Ambient Occlusion is a shading and rendering technique used to calculate how exposed each point in a scene is to ambient lighting. For example, the interior of a tube is typically more occluded (and hence darker) than the exposed outer surfaces, and becomes darker the deeper inside the tube one goes.  
 
+**Specular Definition**: It means the quantity used in three-dimensional (3D) rendering which represents the amount of reflectivity a surface has.  It is a key component in determining the brightness of Specular highlights, along with shininess to determine the size of the highlights. 
+
+Cavity Definition: 
 
 EXAMPLE: ![91C9029E-8E1C-47B9-A9C6-8978C5F80C8D](https://user-images.githubusercontent.com/67673778/156753652-e55254ad-c086-48f1-815a-997f8f14db92.png)
 
