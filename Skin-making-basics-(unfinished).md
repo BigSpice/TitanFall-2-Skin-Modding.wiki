@@ -1,5 +1,8 @@
 
-**Terms the community uses**:
+**TERMS THE COMMUNITY USES**:
+***
+
+
 
 **DDS MEANING**: DDS is the file format the most common skins use.
 This file type is stand still, meaning it CANT be animated.
@@ -25,7 +28,7 @@ They can be seen from any distance. (Downside is these skins do NOT have reflect
 
 **Specular Definition**: It means the quantity used in three-dimensional (3D) rendering which represents the amount of reflectivity a surface has.  It is a key component in determining the brightness of Specular highlights, along with shininess to determine the size of the highlights. 
 
-Cavity Definition: 
+**Cavity Definition:**
 
 EXAMPLE: ![91C9029E-8E1C-47B9-A9C6-8978C5F80C8D](https://user-images.githubusercontent.com/67673778/156753652-e55254ad-c086-48f1-815a-997f8f14db92.png)
 
@@ -33,3 +36,4 @@ EXAMPLE: ![91C9029E-8E1C-47B9-A9C6-8978C5F80C8D](https://user-images.githubuserc
 
 **MAKING SKINS**:
 (This section will be unfinished hopefully for only a day or two so if you are reading this come back at a later date, Thank you.)
+***
