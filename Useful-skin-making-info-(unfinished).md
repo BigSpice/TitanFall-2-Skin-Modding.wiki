@@ -28,7 +28,15 @@ They can be seen from any distance. (Downside is these skins do NOT have reflect
 
 **Specular Definition**: It means the quantity used in three-dimensional (3D) rendering which represents the amount of reflectivity a surface has.  It is a key component in determining the brightness of Specular highlights, along with shininess to determine the size of the highlights. 
 
-**Cavity Definition:**
+**Cavity Definition:** A cavity map is a texture that stores small-scale ambient occlusion. Also called a Crevice map. Cavity map is different from Curvature map which stores the convexity/concavity of a mesh.
+
+**Diffuse Definition:**  A Diffuse map is the most common kind of texture map. It defines the color and pattern of the object. Mapping the diffuse color is like painting an image on the surface of the object.
+
+**Normal Definition:** Normal mapping, or Dot3 bump mapping, is a texture mapping technique used for faking the lighting of bumps and dents – an implementation of bump mapping. It is used to add details without using more polygons.
+
+**Glossiness Definition:** The gloss map defines the smoothness, reflectivity and tightness of specular highlights.
+
+**Emission Definition:** Emission maps are used to describe how much bloom/glow should be emitted from parts of a sprite/texture. Emission maps are grayscale: black means no emission for that pixel, white means full intensity emission. (example, if you want a neon skin you would use emission to do so)
 
 EXAMPLE: ![91C9029E-8E1C-47B9-A9C6-8978C5F80C8D](https://user-images.githubusercontent.com/67673778/156753652-e55254ad-c086-48f1-815a-997f8f14db92.png)
 
