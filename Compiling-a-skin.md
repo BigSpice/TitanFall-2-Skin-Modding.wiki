@@ -21,7 +21,6 @@ What is shown in the screenshot is what should pop up, if so then we can continu
 
 Now, set a name for the skin you have made, then set the asset type, this NEEDS to match whatever model the skin is for. Next, set the save path.
 
-**THE BELOW IS FOR PEOPLE WHO JUST WANT TO REVERT BACK TO DEFAULT SKINS**
 
 
 Once you have done that, just drag the textures into the right locations, if you are unaware of what layer is what then reference this image : https://cdn.discordapp.com/attachments/904102903277584444/935876744932634674/Texture-linking.png
