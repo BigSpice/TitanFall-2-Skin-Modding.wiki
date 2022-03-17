@@ -12,6 +12,7 @@ To import a model into blender for Titanfall, we need a plugin called Blender So
 (**DO NOT UNZIP THE PLUGIN**)Once you download this plugin, open blender and click the "edit" tab in the top left. Then go to "preferences", "add-ons" then click "install" in the top right of the new tab. 
 Find the zip for the plugin and double left click it. We need to confirm you successfully installed it so click the "Enabled add-ons only" box and look for the source tools plugins, if its check then you are good. 
 
+This tutorial provided by NoSkill is also very useful: https://noskill.gitbook.io/titanfall2/r2-ripping/model-ripping
 
 
 
