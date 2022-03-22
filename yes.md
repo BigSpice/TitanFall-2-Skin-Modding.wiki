@@ -1,6 +1,6 @@
+ALL CREDIT GOES TO ALICE FOR MAKING THIS
 
-
-Firstly this wont be talking about how to get the models or textures out of the game, there’s other resources for that already.  And if anything is not clear or you encounter issues that I did not cover either ask me on discord or google it.
+Firstly this wont be talking about how to get the models or textures out of the game, there’s other resources for that already.  And if anything is not clear or you encounter issues that I did not cover either ask me on discord or google it. AIice#5916
 
 ***
 
@@ -190,9 +190,15 @@ And you can add all of these things and many more together to create great textu
 
 I have only covered the surface of this and you can go way more in-depth, as with everything there are great guides on YouTube and they apply to this even if they are using different channels or something like that. Google and find more out for yourself.
 Here are some examples.
+
 https://youtu.be/RQ-hRk0WHJ8
+
 https://youtu.be/a4dURVZEi3E
+
 https://youtu.be/0uKH4S7QD44
+
 https://www.youtube.com/watch?v=_j27AS0VQOw
+
 https://www.youtube.com/watch?v=Zty1TjIOg5w&t=218s
+
 https://substance3d.adobe.com/documentation/spdoc/substance-3d-painter-20316164.html
