@@ -1,3 +1,4 @@
 Welcome to the TitanFall_2_Weapon_Skin_Modding wiki!
 
-Here you will learn the basics to skin making OR if you just want to know how to install a skin then we have that too!
+PLEASE HEAD TO https://app.gitbook.com/o/AgVTjGiXI8sZUhArKpgV/s/1m2WKavW8T00P3RD1dj9/
+WE HAVE MOVED THE WIKI THERE
